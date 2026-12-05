@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alan Turing — Declassified Archival Dossier</title>
+  <title>Alan Turing: The Father of Modern Computing</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Playfair Display (Headings), Lora (Body), IBM Plex Mono (Dossier/Tech) -->
+  <!-- Google Fonts: Playfair Display (Headings), Lora (Body), IBM Plex Mono (Technical/Dossier) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
@@ -18,13 +18,13 @@
       theme: {
         extend: {
           colors: {
-            parchment: '#F3ECE0',
-            parchmentDeep: '#E8DEC8',
-            parchmentCard: '#FAF5EB',
-            ink: '#221D18',
-            inkMuted: '#524A40',
-            brass: '#A87C32',
-            crimson: '#8C2620',
+            parchment: '#F4EDE1',
+            parchmentDeep: '#E7DCC6',
+            parchmentCard: '#FBF7EE',
+            ink: '#231D17',
+            inkMuted: '#544B40',
+            amberGold: '#AD7E2E',
+            crimson: '#8B2620',
           },
           fontFamily: {
             display: ['"Playfair Display"', 'Georgia', 'serif'],
@@ -37,40 +37,40 @@
   </script>
 
   <style>
-    /* Base Reset & Full Viewport Stage */
+    /* Full Viewport Stage */
     html, body {
       margin: 0;
       padding: 0;
       width: 100%;
       height: 100%;
       overflow: hidden;
-      background-color: #F3ECE0;
-      color: #221D18;
+      background-color: #F4EDE1;
+      color: #231D17;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* 1940s Parchment Paper Texture & Vignette */
+    /* 1940s Parchment Texture & Vignette */
     .paper-bg {
-      background-color: #F3ECE0;
+      background-color: #F4EDE1;
       background-image:
-        radial-gradient(ellipse at center, rgba(243, 236, 224, 0.15) 0%, rgba(188, 169, 134, 0.42) 100%),
-        repeating-linear-gradient(0deg, rgba(34, 29, 24, 0.016) 0px, rgba(34, 29, 24, 0.016) 1px, transparent 1px, transparent 3px),
-        repeating-linear-gradient(90deg, rgba(34, 29, 24, 0.012) 0px, rgba(34, 29, 24, 0.012) 1px, transparent 1px, transparent 4px);
+        radial-gradient(ellipse at center, rgba(244, 237, 225, 0.15) 0%, rgba(186, 166, 131, 0.42) 100%),
+        repeating-linear-gradient(0deg, rgba(35, 29, 23, 0.015) 0px, rgba(35, 29, 23, 0.015) 1px, transparent 1px, transparent 3px),
+        repeating-linear-gradient(90deg, rgba(35, 29, 23, 0.012) 0px, rgba(35, 29, 23, 0.012) 1px, transparent 1px, transparent 4px);
     }
 
     /* Double-Rule Archival Dossier Frame */
     .dossier-frame {
-      border: 2px solid rgba(168, 124, 50, 0.55);
+      border: 2px solid rgba(173, 126, 46, 0.55);
       box-shadow:
-        inset 0 0 0 4px #F3ECE0,
-        inset 0 0 0 5px rgba(168, 124, 50, 0.28),
-        0 12px 32px rgba(34, 29, 24, 0.12);
+        inset 0 0 0 4px #F4EDE1,
+        inset 0 0 0 5px rgba(173, 126, 46, 0.28),
+        0 12px 32px rgba(35, 29, 23, 0.12);
     }
 
-    /* Declassified Crimson Rubber Stamp */
+    /* Declassified Stamp */
     .stamp-badge {
-      border: 2px solid #8C2620;
-      color: #8C2620;
+      border: 2px solid #8B2620;
+      color: #8B2620;
       font-family: 'IBM Plex Mono', monospace;
       font-weight: 700;
       letter-spacing: 0.12em;
@@ -78,27 +78,22 @@
       padding: 0.2rem 0.65rem;
       display: inline-block;
       transform: rotate(-1.2deg);
-      box-shadow: inset 0 0 0 1px rgba(140, 38, 32, 0.25);
-      background: rgba(140, 38, 32, 0.04);
+      box-shadow: inset 0 0 0 1px rgba(139, 38, 32, 0.25);
+      background: rgba(139, 38, 32, 0.04);
     }
 
     /* Vintage Mounted Photograph */
     .photo-mount {
       background: #FCF9F2;
-      padding: 0.55rem;
-      border: 1px solid rgba(34, 29, 24, 0.22);
-      box-shadow: 0 8px 20px -4px rgba(34, 29, 24, 0.2), 0 2px 6px rgba(34, 29, 24, 0.1);
+      padding: 0.5rem;
+      border: 1px solid rgba(35, 29, 23, 0.22);
+      box-shadow: 0 8px 20px -4px rgba(35, 29, 23, 0.2), 0 2px 6px rgba(35, 29, 23, 0.1);
       position: relative;
-      cursor: pointer;
       transition: transform 0.35s ease, box-shadow 0.35s ease;
     }
 
-    .photo-mount:hover {
-      box-shadow: 0 12px 26px -4px rgba(34, 29, 24, 0.28);
-    }
-
     .photo-mount img {
-      filter: sepia(12%) contrast(1.04);
+      filter: sepia(10%) contrast(1.04);
       transition: filter 0.35s ease;
     }
 
@@ -106,39 +101,19 @@
       filter: sepia(2%) contrast(1.06);
     }
 
-    /* Hover Swap Hint on Images */
-    .photo-swap-hint {
-      position: absolute;
-      top: 0.75rem;
-      right: 0.75rem;
-      background: rgba(34, 29, 24, 0.78);
-      color: #F3ECE0;
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 10px;
-      padding: 2px 7px;
-      border-radius: 3px;
-      opacity: 0;
-      transition: opacity 0.25s ease;
-      pointer-events: none;
-    }
-
-    .photo-mount:hover .photo-swap-hint {
-      opacity: 1;
-    }
-
-    /* Archival Content Card */
+    /* Archival Content Cards */
     .dossier-card {
-      background: rgba(250, 245, 235, 0.85);
-      border: 1px solid rgba(168, 124, 50, 0.38);
-      border-left: 3px solid #A87C32;
-      box-shadow: 0 2px 8px rgba(34, 29, 24, 0.05);
+      background: rgba(251, 247, 238, 0.86);
+      border: 1px solid rgba(173, 126, 46, 0.38);
+      border-left: 3px solid #AD7E2E;
+      box-shadow: 0 2px 8px rgba(35, 29, 23, 0.05);
     }
 
     .dossier-card-crimson {
-      background: rgba(250, 245, 235, 0.88);
-      border: 1px solid rgba(140, 38, 32, 0.32);
-      border-left: 3px solid #8C2620;
-      box-shadow: 0 2px 8px rgba(34, 29, 24, 0.05);
+      background: rgba(251, 247, 238, 0.9);
+      border: 1px solid rgba(139, 38, 32, 0.32);
+      border-left: 3px solid #8B2620;
+      box-shadow: 0 2px 8px rgba(35, 29, 23, 0.05);
     }
 
     /* Slide Visibility & Transitions */
@@ -185,7 +160,7 @@
       content: '▋';
       display: inline-block;
       margin-left: 3px;
-      color: #8C2620;
+      color: #8B2620;
       animation: blink 0.85s step-end infinite;
     }
 
@@ -204,24 +179,24 @@
       animation: slowSpin 80s linear infinite;
     }
 
-    /* Custom Subtle Scrollbar for Small Viewports */
+    /* Subtle Scrollbar */
     .slide::-webkit-scrollbar {
       width: 5px;
     }
     .slide::-webkit-scrollbar-thumb {
-      background: rgba(168, 124, 50, 0.4);
+      background: rgba(173, 126, 46, 0.4);
       border-radius: 3px;
     }
   </style>
 </head>
 <body class="paper-bg font-body relative select-none">
 
-  <!-- Hidden Local File Picker for Click-to-Load / Swap Images -->
+  <!-- Hidden Local File Picker (only used if an image fails to load) -->
   <input type="file" id="local-img-picker" accept="image/*" class="hidden" />
 
   <!-- Subtle Background Watermarks -->
   <div class="pointer-events-none fixed inset-0 overflow-hidden z-0 opacity-[0.04]">
-    <svg class="watermark-rotor absolute -right-28 -top-28 w-[480px] h-[480px] text-ink" viewBox="0 0 100 100" fill="currentColor">
+    <svg class="watermark-rotor absolute -right-28 -top-28 w-[460px] h-[460px] text-ink" viewBox="0 0 100 100" fill="currentColor">
       <path d="M50 15a35 35 0 100 70 35 35 0 000-70zm0 12a23 23 0 110 46 23 23 0 010-46z"/>
       <rect x="46" y="2" width="8" height="14" rx="1"/>
       <rect x="46" y="84" width="8" height="14" rx="1"/>
@@ -242,44 +217,43 @@
     <div class="dossier-frame relative w-full h-full rounded-sm overflow-hidden bg-parchment/45 backdrop-blur-[1px]">
 
       <!-- Persistent Archival Top Header Bar -->
-      <div class="absolute top-2.5 left-4 right-4 sm:left-6 sm:right-6 flex justify-between items-center text-[10px] sm:text-[11px] font-mono tracking-widest text-inkMuted/80 border-b border-brass/30 pb-1.5 z-20 pointer-events-none">
+      <div class="absolute top-2.5 left-4 right-4 sm:left-6 sm:right-6 flex justify-between items-center text-[10px] sm:text-[11px] font-mono tracking-widest text-inkMuted/80 border-b border-amberGold/30 pb-1.5 z-20 pointer-events-none">
         <span>FILE NO. AT-1912-1954</span>
         <span class="hidden md:inline text-crimson font-semibold">DECLASSIFIED ARCHIVE // BLETCHLEY PARK</span>
         <span id="top-file-tag" class="font-semibold text-ink">DOSSIER 01 / 08</span>
       </div>
 
-      <!-- ==================== SLIDE 1: COVER — DECLASSIFIED DOSSIER ==================== -->
+      <!-- ==================== SLIDE 1: TITLE & EXECUTIVE SUMMARY ==================== -->
       <section class="slide active px-5 sm:px-10 lg:px-12 pt-11 pb-4 justify-between" data-slide="1">
         <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center gap-4 lg:gap-6">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-8 items-center">
             <!-- Left Editorial Block -->
             <div class="md:col-span-7 flex flex-col items-start space-y-3.5">
               <div class="stagger s1 stamp-badge text-[10px] sm:text-xs">
-                DECLASSIFIED ARCHIVE // FILE NO. AT-1912-1954 // BLETCHLEY PARK
+                DECLASSIFIED // BLETCHLEY PARK // HUT 8
               </div>
-              <h1 class="cipher-title font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-ink leading-[1.08] tracking-tight"
-                  data-text="Alan Turing: Architect of the Modern Age">
-                Alan Turing: Architect of the Modern Age
+              <h1 class="cipher-title font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-ink leading-[1.08] tracking-tight"
+                  data-text="Alan Turing: The Father of Modern Computing">
+                Alan Turing: The Father of Modern Computing
               </h1>
-              <div class="stagger s2 w-24 h-0.5 bg-brass"></div>
+              <div class="stagger s2 w-24 h-0.5 bg-amberGold"></div>
               <p class="stagger s3 font-body text-base sm:text-lg lg:text-xl text-inkMuted leading-relaxed max-w-2xl">
-                Mathematician, Cryptanalyst, Logician &amp; Pioneer of Computer Science and Artificial Intelligence.
+                Mathematician, World War II codebreaker, logician, and pioneer of theoretical computer science and Artificial Intelligence.
               </p>
               <div class="stagger s4 dossier-card rounded-sm px-4 py-2.5 max-w-xl">
                 <p class="font-mono text-xs text-inkMuted leading-relaxed">
-                  <strong class="text-crimson">EXECUTIVE SUMMARY:</strong> From formalizing the mathematical limits of computation to breaking the Nazi Enigma cipher and founding the field of machine intelligence, Alan Turing reshaped 20th-century history and built the blueprint of our digital world.
+                  <strong class="text-crimson">EXECUTIVE SUMMARY:</strong> From formalizing the mathematical blueprint of programmable computers to cracking the German Enigma cipher and proposing the Turing Test, Alan Turing shaped the course of the 20th century and built the foundation of our digital world.
                 </p>
               </div>
             </div>
 
             <!-- Right Archival Portrait -->
             <div class="md:col-span-5 flex justify-center stagger s3">
-              <div class="photo-mount max-w-[230px] sm:max-w-[270px] lg:max-w-[300px] w-full rotate-1" onclick="triggerImageSwap(this)">
-                <span class="photo-swap-hint">Click to swap image</span>
+              <div class="photo-mount max-w-[220px] sm:max-w-[260px] lg:max-w-[290px] w-full rotate-1">
                 <div class="aspect-[3/4] w-full overflow-hidden bg-parchmentDeep flex items-center justify-center relative">
-                  <img src="image_25d041.png" alt="Alan Mathison Turing, OBE FRS (1912–1954)"
+                  <img src="images.jpeg" alt="Alan Mathison Turing (1912–1954)"
                        class="w-full h-full object-cover"
-                       onerror="handleImageError(this, 'image_25d041.png', 'Portrait of Alan Turing')">
+                       onerror="handleImageError(this, 'images.jpeg', 'Portrait of Alan Turing')">
                 </div>
                 <p class="mt-2 text-center font-mono text-[11px] font-semibold text-inkMuted tracking-wide">
                   Alan Mathison Turing, OBE FRS (1912–1954)
@@ -288,75 +262,66 @@
             </div>
           </div>
 
-          <!-- Bottom 4-Stat Highlight Strip -->
+          <!-- Bottom 4-Highlight Timeline Strip -->
           <div class="stagger s5 grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 pt-1">
             <div class="dossier-card rounded-sm px-3.5 py-2.5">
               <p class="font-mono text-xs font-bold text-crimson">1936</p>
               <p class="font-display text-sm sm:text-base font-bold text-ink">Universal Turing Machine</p>
-              <p class="text-[11px] text-inkMuted">Theoretical foundation of modern computers</p>
+              <p class="text-[11px] text-inkMuted">Theoretical blueprint for modern computers</p>
             </div>
             <div class="dossier-card rounded-sm px-3.5 py-2.5">
               <p class="font-mono text-xs font-bold text-crimson">1940–45</p>
               <p class="font-display text-sm sm:text-base font-bold text-ink">Bletchley Park &amp; Enigma</p>
-              <p class="text-[11px] text-inkMuted">Cracked Nazi naval ciphers in Hut 8</p>
+              <p class="text-[11px] text-inkMuted">Cracked Nazi ciphers in Hut 8</p>
             </div>
             <div class="dossier-card rounded-sm px-3.5 py-2.5">
               <p class="font-mono text-xs font-bold text-crimson">1950</p>
               <p class="font-display text-sm sm:text-base font-bold text-ink">The Turing Test &amp; AI</p>
-              <p class="text-[11px] text-inkMuted">Proposed the benchmark for machine intelligence</p>
+              <p class="text-[11px] text-inkMuted">Asked “Can machines think?”</p>
             </div>
             <div class="dossier-card-crimson rounded-sm px-3.5 py-2.5">
-              <p class="font-mono text-xs font-bold text-crimson">2013</p>
-              <p class="font-display text-sm sm:text-base font-bold text-ink">Posthumous Royal Pardon</p>
-              <p class="text-[11px] text-inkMuted">Official redress &amp; the 2017 Turing Law</p>
+              <p class="font-mono text-xs font-bold text-crimson">2021</p>
+              <p class="font-display text-sm sm:text-base font-bold text-ink">UK £50 Banknote</p>
+              <p class="text-[11px] text-inkMuted">Honored as a global icon of science</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ==================== SLIDE 2: EARLY GENIUS & THE TURING MACHINE ==================== -->
+      <!-- ==================== SLIDE 2: EARLY LIFE & THE UNIVERSAL TURING MACHINE ==================== -->
       <section class="slide px-5 sm:px-10 lg:px-12 pt-11 pb-4" data-slide="2">
         <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center gap-3.5">
-          <!-- Slide Header -->
           <div>
             <p class="stagger s1 font-mono text-[11px] font-bold tracking-[0.2em] text-crimson uppercase">
-              SECTION 01 // BIOGRAPHY &amp; FOUNDATIONAL LOGIC (1912–1938)
+              SECTION 01 // BIOGRAPHY &amp; COMPUTABILITY (1912–1938)
             </p>
             <h2 class="cipher-title font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-ink"
-                data-text="Early Genius & The Turing Machine">
-              Early Genius &amp; The Turing Machine
+                data-text="Early Life & The Universal Turing Machine">
+              Early Life &amp; The Universal Turing Machine
             </h2>
-            <div class="stagger s1 w-16 h-0.5 bg-brass mt-1.5"></div>
+            <div class="stagger s1 w-16 h-0.5 bg-amberGold mt-1.5"></div>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
-            <!-- Left Column: Vertical Biographical Timeline -->
+            <!-- Left Column: Biographical Timeline -->
             <div class="lg:col-span-6 flex flex-col justify-between space-y-2.5">
               <div class="stagger s2 dossier-card rounded-sm p-3 flex gap-3 items-start">
                 <span class="font-mono text-xs font-bold text-parchment bg-ink px-2 py-0.5 rounded-sm shrink-0">1912</span>
                 <div>
-                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">London (Paddington)</h3>
-                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Born June 23; displayed extraordinary curiosity in mathematics, chemistry, and puzzles from early childhood.</p>
+                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Born in London</h3>
+                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Born June 23 in Paddington, London; showed an extraordinary passion for mathematics, chemistry, and puzzles from an early age.</p>
                 </div>
               </div>
 
               <div class="stagger s3 dossier-card rounded-sm p-3 flex gap-3 items-start">
-                <span class="font-mono text-xs font-bold text-parchment bg-ink px-2 py-0.5 rounded-sm shrink-0">1926</span>
+                <span class="font-mono text-xs font-bold text-parchment bg-ink px-2 py-0.5 rounded-sm shrink-0">1931–35</span>
                 <div>
-                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Sherborne School</h3>
-                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Famously cycled <strong>60 miles</strong> during the UK General Strike—stopping overnight at an inn—just to attend his first day of school.</p>
+                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">King's College, Cambridge</h3>
+                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Graduated with First-Class Honors in Mathematics and was elected a <strong>Fellow at age 22</strong> after independently proving the Central Limit Theorem.</p>
                 </div>
               </div>
 
               <div class="stagger s4 dossier-card rounded-sm p-3 flex gap-3 items-start">
-                <span class="font-mono text-xs font-bold text-parchment bg-ink px-2 py-0.5 rounded-sm shrink-0">1931–34</span>
-                <div>
-                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">King's College, Cambridge</h3>
-                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Graduated with First-Class Honors in Mathematics and was elected a <strong>Fellow at age 22</strong> after proving the Central Limit Theorem.</p>
-                </div>
-              </div>
-
-              <div class="stagger s5 dossier-card rounded-sm p-3 flex gap-3 items-start">
                 <span class="font-mono text-xs font-bold text-parchment bg-crimson px-2 py-0.5 rounded-sm shrink-0">1936–38</span>
                 <div>
                   <h3 class="font-display text-sm sm:text-base font-bold text-ink">Princeton University</h3>
@@ -365,33 +330,33 @@
               </div>
             </div>
 
-            <!-- Right Column: Deep-Dive Card + Interactive Turing Machine Tape -->
+            <!-- Right Column: Turing Machine Explanation + Interactive Tape Visualizer -->
             <div class="lg:col-span-6 flex flex-col justify-between gap-3">
               <div class="stagger s3 dossier-card-crimson rounded-sm p-4 space-y-2">
                 <div class="flex items-center justify-between">
                   <h3 class="font-display text-lg sm:text-xl font-bold text-ink">The Universal Turing Machine</h3>
-                  <span class="font-mono text-[10px] font-bold text-crimson border border-crimson/50 px-2 py-0.5 rounded-sm">PAPER // 1936</span>
+                  <span class="font-mono text-[10px] font-bold text-crimson border border-crimson/50 px-2 py-0.5 rounded-sm">BLUEPRINT // 1936</span>
                 </div>
                 <p class="text-xs sm:text-sm text-ink leading-relaxed">
-                  To solve David Hilbert’s famous <em>Entscheidungsproblem</em> (Decision Problem), Turing imagined a simple abstract device: an <strong>infinite paper tape</strong> divided into cells, a <strong>read/write head</strong>, and a finite table of state rules.
+                  Turing imagined an abstract device using an <strong>infinite paper tape</strong> divided into cells, a <strong>read/write head</strong>, and a finite table of state rules.
                 </p>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  He proved that a single <strong>Universal Machine</strong> could simulate any other machine by reading its instructions from the tape—inventing the core concept of <strong>programmable software</strong>.
+                  He proved a single <strong>Universal Machine</strong> could simulate any other machine by reading instructions from the tape—inventing the core concept of <strong>programmable software</strong>.
                 </p>
               </div>
 
-              <!-- Interactive Turing Machine Tape Visualizer -->
-              <div class="stagger s4 bg-[#221D18] text-parchment border-2 border-brass/70 rounded-sm p-3.5 shadow-md space-y-2.5">
-                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-brass/30 pb-2">
+              <!-- Interactive Binary Tape Visualizer -->
+              <div class="stagger s4 bg-[#231D17] text-parchment border-2 border-amberGold/70 rounded-sm p-3.5 shadow-md space-y-2.5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-amberGold/30 pb-2">
                   <div>
-                    <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-brass">Interactive Turing Tape</span>
-                    <span class="font-mono text-[10px] text-parchment/70 ml-2">Rule: Invert Bits &amp; Scan</span>
+                    <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-amberGold">Interactive Turing Tape</span>
+                    <span class="font-mono text-[10px] text-parchment/70 ml-2">Rule: Invert Bits &amp; Shift Right</span>
                   </div>
                   <div class="flex items-center gap-1.5">
-                    <button id="tm-play-btn" onclick="toggleTuringMachine()" class="px-2.5 py-1 bg-brass hover:bg-brass/90 text-ink font-mono text-[11px] font-bold rounded-sm cursor-pointer transition">
+                    <button id="tm-play-btn" onclick="toggleTuringMachine()" class="px-2.5 py-1 bg-amberGold hover:bg-amberGold/90 text-ink font-mono text-[11px] font-bold rounded-sm cursor-pointer transition">
                       Pause
                     </button>
-                    <button onclick="stepTuringMachine()" class="px-2.5 py-1 bg-parchment/15 hover:bg-parchment/25 text-parchment border border-brass/40 font-mono text-[11px] rounded-sm cursor-pointer transition">
+                    <button onclick="stepTuringMachine()" class="px-2.5 py-1 bg-parchment/15 hover:bg-parchment/25 text-parchment border border-amberGold/40 font-mono text-[11px] rounded-sm cursor-pointer transition">
                       Step →
                     </button>
                   </div>
@@ -404,10 +369,10 @@
                   </div>
                 </div>
 
-                <!-- State & Status Readout -->
-                <div class="flex items-center justify-between text-[11px] font-mono pt-1 border-t border-brass/25">
-                  <span>STATE: <strong id="tm-state" class="text-brass">q0 (READ)</strong></span>
-                  <span>HEAD POS: <strong id="tm-head-pos" class="text-parchment">CELL 4</strong></span>
+                <!-- State Readout -->
+                <div class="flex items-center justify-between text-[11px] font-mono pt-1 border-t border-amberGold/25">
+                  <span>STATE: <strong id="tm-state" class="text-amberGold">q0 (READ)</strong></span>
+                  <span>HEAD: <strong id="tm-head-pos" class="text-parchment">CELL 1</strong></span>
                   <span id="tm-action" class="text-crimson bg-parchment px-1.5 py-0.5 rounded-sm font-bold">WRITE 1 → R</span>
                 </div>
               </div>
@@ -421,42 +386,41 @@
         <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center gap-3.5">
           <div>
             <p class="stagger s1 font-mono text-[11px] font-bold tracking-[0.2em] text-crimson uppercase">
-              SECTION 02 // CRYPTANALYSIS AT BLETCHLEY PARK (1939–1945)
+              SECTION 02 // BLETCHLEY PARK — HUT 8 (1939–1945)
             </p>
             <h2 class="cipher-title font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-ink"
                 data-text="World War II & Breaking Enigma">
               World War II &amp; Breaking Enigma
             </h2>
-            <div class="stagger s1 w-16 h-0.5 bg-brass mt-1.5"></div>
+            <div class="stagger s1 w-16 h-0.5 bg-amberGold mt-1.5"></div>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-center">
-            <!-- Left Column: Archival Photo + Impact Metrics Box -->
+            <!-- Left Column: Photo + Impact Metrics -->
             <div class="lg:col-span-5 flex flex-col gap-3">
-              <div class="stagger s2 photo-mount w-full -rotate-1" onclick="triggerImageSwap(this)">
-                <span class="photo-swap-hint">Click to swap image</span>
+              <div class="stagger s2 photo-mount w-full -rotate-1">
                 <div class="aspect-[16/10] w-full overflow-hidden bg-parchmentDeep flex items-center justify-center">
-                  <img src="image_25d81f.jpg" alt="German Enigma Cipher Machine"
+                  <img src="turing machine.jpeg" alt="Enigma Cipher Machine & Wartime Codebreaking"
                        class="w-full h-full object-cover"
-                       onerror="handleImageError(this, 'image_25d81f.jpg', 'German Enigma Cipher Machine')">
+                       onerror="handleImageError(this, 'turing machine.jpeg', 'Enigma / Bombe Machine')">
                 </div>
                 <p class="mt-1.5 text-center font-mono text-[11px] text-inkMuted">
-                  FIG. 2 — German Enigma Electromechanical Cipher Machine
+                  FIG. 2 — Wartime Electromechanical Codebreaking
                 </p>
               </div>
 
               <!-- Impact Metrics Box -->
-              <div class="stagger s4 bg-[#221D18] text-parchment border border-brass/60 rounded-sm p-3 grid grid-cols-3 gap-2 text-center">
-                <div class="border-r border-brass/30 pr-1">
-                  <p class="font-display text-base sm:text-lg font-bold text-brass">158 Quint.</p>
+              <div class="stagger s4 bg-[#231D17] text-parchment border border-amberGold/60 rounded-sm p-3 grid grid-cols-3 gap-2 text-center">
+                <div class="border-r border-amberGold/30 pr-1">
+                  <p class="font-display text-base sm:text-lg font-bold text-amberGold">Trillions</p>
                   <p class="font-mono text-[9px] sm:text-[10px] text-parchment/75 uppercase">Daily Settings</p>
                 </div>
-                <div class="border-r border-brass/30 pr-1">
-                  <p class="font-display text-base sm:text-lg font-bold text-brass">2–4 Years</p>
+                <div class="border-r border-amberGold/30 pr-1">
+                  <p class="font-display text-base sm:text-lg font-bold text-amberGold">2+ Years</p>
                   <p class="font-mono text-[9px] sm:text-[10px] text-parchment/75 uppercase">War Shortened</p>
                 </div>
                 <div>
-                  <p class="font-display text-base sm:text-lg font-bold text-brass">~14 Million</p>
+                  <p class="font-display text-base sm:text-lg font-bold text-amberGold">Millions</p>
                   <p class="font-mono text-[9px] sm:text-[10px] text-parchment/75 uppercase">Lives Saved</p>
                 </div>
               </div>
@@ -466,11 +430,11 @@
             <div class="lg:col-span-7 flex flex-col gap-3">
               <div class="stagger s2 dossier-card rounded-sm p-3.5">
                 <div class="flex items-center justify-between mb-1">
-                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">1. The Enigma Challenge</h3>
-                  <span class="font-mono text-[10px] font-bold text-brass">STECKERBRETT</span>
+                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">1. The Enigma Cipher</h3>
+                  <span class="font-mono text-[10px] font-bold text-amberGold">158 QUINTILLION</span>
                 </div>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  The German military encrypted orders using Enigma—an electromechanical device with rotating rotors, a reflector, and a plugboard (<em>Steckerbrett</em>). Because cipher keys were reset every midnight, manual decryption was virtually impossible.
+                  The German military encrypted messages with the Enigma machine, which had trillions of possible rotor and plugboard settings that reset every single midnight—making manual decryption virtually impossible.
                 </p>
               </div>
 
@@ -480,17 +444,17 @@
                   <span class="font-mono text-[10px] font-bold text-crimson">ULTRA SECRET</span>
                 </div>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Leading Hut 8 at Bletchley Park, Turing and Gordon Welchman engineered the <strong>Bombe</strong>—building on earlier Polish cryptanalyst Marian Rejewski’s work. Using predictable phrases (<em>“cribs”</em> like weather reports), it eliminated millions of impossible rotor settings in hours.
+                  Working secretly at Bletchley Park, Turing and Gordon Welchman designed the <strong>Bombe</strong>—an electromechanical machine that used predictable phrases (<em>“cribs”</em> like weather reports) to eliminate impossible settings in hours.
                 </p>
               </div>
 
               <div class="stagger s4 dossier-card rounded-sm p-3.5">
                 <div class="flex items-center justify-between mb-1">
-                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">3. Turning the Battle of the Atlantic</h3>
-                  <span class="font-mono text-[10px] font-bold text-brass">KRIEGSMARINE</span>
+                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">3. Turning the Tide of War</h3>
+                  <span class="font-mono text-[10px] font-bold text-amberGold">ATLANTIC</span>
                 </div>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Breaking German Naval (<em>Kriegsmarine</em>) Enigma codes enabled Allied supply convoys to evade U-boat wolfpacks, securing vital transatlantic lifelines and accelerating the Allied victory in Europe.
+                  Cracking German Naval Enigma allowed Allied convoys to evade U-boats. Historians estimate Turing’s work shortened World War II by at least <strong>2 to 4 years</strong> and saved <strong>millions of lives</strong>.
                 </p>
               </div>
             </div>
@@ -498,71 +462,70 @@
         </div>
       </section>
 
-      <!-- ==================== SLIDE 4: BIRTH OF ELECTRONIC COMPUTING — THE ACE ==================== -->
+      <!-- ==================== SLIDE 4: EARLY COMPUTING & MATHEMATICAL BIOLOGY ==================== -->
       <section class="slide px-5 sm:px-10 lg:px-12 pt-11 pb-4" data-slide="4">
         <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center gap-3.5">
           <div>
             <p class="stagger s1 font-mono text-[11px] font-bold tracking-[0.2em] text-crimson uppercase">
-              SECTION 03 // POST-WAR ENGINEERING (1945–1950)
+              SECTION 03 // POST-WAR INNOVATION (1945–1952)
             </p>
             <h2 class="cipher-title font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-ink"
-                data-text="Birth of Electronic Computing: The ACE">
-              Birth of Electronic Computing: The ACE
+                data-text="Early Computing & Mathematical Biology">
+              Early Computing &amp; Mathematical Biology
             </h2>
-            <div class="stagger s1 w-16 h-0.5 bg-brass mt-1.5"></div>
+            <div class="stagger s1 w-16 h-0.5 bg-amberGold mt-1.5"></div>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-center">
-            <!-- Left Column: Large ACE Pilot Model Photo -->
+            <!-- Left Column: Photo -->
             <div class="lg:col-span-6 flex flex-col gap-2.5 stagger s2">
-              <div class="photo-mount w-full rotate-1" onclick="triggerImageSwap(this)">
-                <span class="photo-swap-hint">Click to swap image</span>
+              <div class="photo-mount w-full rotate-1">
                 <div class="aspect-[16/10] w-full overflow-hidden bg-parchmentDeep flex items-center justify-center">
-                  <img src="image_264c47.jpg" alt="Pilot ACE at the National Physical Laboratory, 1950"
+                  <img src="turing test.jpeg" alt="Early Electronic Computing & ACE"
                        class="w-full h-full object-cover"
-                       onerror="handleImageError(this, 'image_264c47.jpg', 'DSIR ACE Pilot Model 1950')">
+                       onerror="handleImageError(this, 'turing test.jpeg', 'Early Computing / ACE')">
                 </div>
                 <p class="mt-1.5 text-center font-mono text-[11px] font-semibold text-inkMuted">
-                  FIG. 3 — Pilot ACE at the National Physical Laboratory (NPL), 1950
+                  FIG. 3 — Early Stored-Program Computing &amp; Machine Logic
                 </p>
               </div>
 
               <div class="grid grid-cols-3 gap-2 text-center font-mono text-[11px]">
-                <div class="bg-parchmentCard border border-brass/40 rounded-sm py-1.5 px-2">
-                  <span class="block font-bold text-crimson text-sm">1 MHz</span>
-                  <span class="text-inkMuted text-[10px]">Clock Speed</span>
+                <div class="bg-parchmentCard border border-amberGold/40 rounded-sm py-1.5 px-2">
+                  <span class="block font-bold text-crimson text-sm">ACE</span>
+                  <span class="text-inkMuted text-[10px]">Stored-Program</span>
                 </div>
-                <div class="bg-parchmentCard border border-brass/40 rounded-sm py-1.5 px-2">
-                  <span class="block font-bold text-crimson text-sm">~800</span>
-                  <span class="text-inkMuted text-[10px]">Vacuum Tubes</span>
+                <div class="bg-parchmentCard border border-amberGold/40 rounded-sm py-1.5 px-2">
+                  <span class="block font-bold text-crimson text-sm">Turochamp</span>
+                  <span class="text-inkMuted text-[10px]">1st Chess Program</span>
                 </div>
-                <div class="bg-parchmentCard border border-brass/40 rounded-sm py-1.5 px-2">
-                  <span class="block font-bold text-crimson text-sm">1950</span>
-                  <span class="text-inkMuted text-[10px]">First Program Run</span>
+                <div class="bg-parchmentCard border border-amberGold/40 rounded-sm py-1.5 px-2">
+                  <span class="block font-bold text-crimson text-sm">1952</span>
+                  <span class="text-inkMuted text-[10px]">Morphogenesis</span>
                 </div>
               </div>
             </div>
 
-            <!-- Right Column: Detailed Technical Cards -->
+            <!-- Right Column: 3 Technical Cards -->
             <div class="lg:col-span-6 flex flex-col gap-3">
               <div class="stagger s2 dossier-card rounded-sm p-3.5">
                 <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Automatic Computing Engine (ACE)</h3>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  In 1945 at the National Physical Laboratory, Turing drafted one of the earliest and most complete designs for a <strong>stored-program electronic computer</strong>—turning his 1936 theoretical machine into physical hardware.
+                  At the National Physical Laboratory, Turing designed the <strong>ACE</strong>—one of the earliest stored-program electronic computers, pioneering software subroutines and high-speed 1 MHz computation.
                 </p>
               </div>
 
               <div class="stagger s3 dossier-card-crimson rounded-sm p-3.5">
-                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Engineering Innovations</h3>
+                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Turochamp — Pioneer of Computer Chess</h3>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Operating at an astonishing <strong>1 MHz clock speed</strong>, Pilot ACE used acoustic <strong>mercury delay lines</strong> for memory and pioneered foundational programming concepts including <strong>software subroutines and call stacks</strong>.
+                  Alongside David Champernowne, Turing wrote <strong>Turochamp</strong>, one of the first chess-playing algorithms in history—executing moves by hand because computers weren't yet fast enough to run it.
                 </p>
               </div>
 
               <div class="stagger s4 dossier-card rounded-sm p-3.5">
-                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Manchester Mark 1 &amp; Turochamp (1948–1950)</h3>
+                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Mathematical Biology: Morphogenesis</h3>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Later at the University of Manchester, Turing developed software for the <strong>Manchester Mark 1</strong> and wrote <strong>Turochamp</strong>—one of the world’s first chess-playing algorithms, which he executed by hand before computers were fast enough to run it.
+                  In 1952, Turing used <strong>reaction–diffusion equations</strong> to explain how biological patterns—such as <strong>zebra stripes, leopard spots, and spirals</strong>—emerge naturally from simple chemical interactions.
                 </p>
               </div>
             </div>
@@ -570,46 +533,44 @@
         </div>
       </section>
 
-      <!-- ==================== SLIDE 5: ARTIFICIAL INTELLIGENCE & MATHEMATICAL BIOLOGY ==================== -->
+      <!-- ==================== SLIDE 5: THE FOUNDATIONS OF ARTIFICIAL INTELLIGENCE ==================== -->
       <section class="slide px-5 sm:px-10 lg:px-12 pt-11 pb-4" data-slide="5">
         <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center gap-3">
           <div>
             <p class="stagger s1 font-mono text-[11px] font-bold tracking-[0.2em] text-crimson uppercase">
-              SECTION 04 // MACHINE INTELLIGENCE &amp; NATURE (1950–1952)
+              SECTION 04 // MACHINE INTELLIGENCE (1950–1956)
             </p>
             <h2 class="cipher-title font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-ink"
-                data-text="Artificial Intelligence & Mathematical Biology">
-              Artificial Intelligence &amp; Mathematical Biology
+                data-text="The Foundations of Artificial Intelligence">
+              The Foundations of Artificial Intelligence
             </h2>
           </div>
 
           <!-- Typewriter Quote Banner -->
-          <div class="stagger s2 bg-[#221D18] text-parchment border-l-4 border-crimson px-4 py-2.5 rounded-r-sm flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+          <div class="stagger s2 bg-[#231D17] text-parchment border-l-4 border-crimson px-4 py-2.5 rounded-r-sm flex flex-col sm:flex-row sm:items-center justify-between gap-1">
             <p class="typewriter-quote type-cursor font-mono text-sm sm:text-base font-semibold text-parchment"
                data-quote="“I propose to consider the question, ‘Can machines think?’”"></p>
-            <span class="font-mono text-[11px] text-brass shrink-0">— Mind Journal, Oct 1950</span>
+            <span class="font-mono text-[11px] text-amberGold shrink-0">— Computing Machinery and Intelligence (1950)</span>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-            <!-- Left Column: Interactive Turing Test Diagram -->
+            <!-- Left Column: Interactive Turing Test Simulator -->
             <div class="lg:col-span-6 stagger s3 dossier-card rounded-sm p-3.5 flex flex-col justify-between gap-2.5">
               <div class="flex items-center justify-between">
-                <h3 class="font-display text-base sm:text-lg font-bold text-ink">The Imitation Game (Turing Test)</h3>
+                <h3 class="font-display text-base sm:text-lg font-bold text-ink">The Turing Test (Imitation Game)</h3>
                 <button onclick="simulateTuringTest()" class="px-2.5 py-1 bg-crimson hover:bg-crimson/90 text-parchment font-mono text-[10px] font-bold rounded-sm cursor-pointer transition">
                   Simulate Query ▸
                 </button>
               </div>
 
               <!-- Visual Node Diagram -->
-              <div class="bg-parchmentDeep/70 border border-brass/35 rounded-sm p-3 space-y-2.5">
+              <div class="bg-parchmentDeep/70 border border-amberGold/35 rounded-sm p-3 space-y-2.5">
                 <div class="grid grid-cols-3 items-center gap-2 text-center font-mono">
-                  <!-- Interrogator C -->
-                  <div class="bg-ink text-parchment p-2 rounded-sm border border-brass">
-                    <span class="block text-[10px] text-brass">INTERROGATOR</span>
+                  <div class="bg-ink text-parchment p-2 rounded-sm border border-amberGold">
+                    <span class="block text-[10px] text-amberGold">INTERROGATOR</span>
                     <strong class="text-xs sm:text-sm">Human (C)</strong>
                   </div>
 
-                  <!-- Text Interface -->
                   <div class="flex flex-col items-center">
                     <span class="text-[9px] text-crimson font-bold uppercase">Blind Text</span>
                     <div class="w-full h-0.5 bg-crimson my-1 relative">
@@ -618,9 +579,8 @@
                     <span class="text-[9px] text-inkMuted">Teleprinter</span>
                   </div>
 
-                  <!-- Respondents A & B -->
                   <div class="flex flex-col gap-1.5">
-                    <div id="tt-node-a" class="bg-parchmentCard border border-brass p-1.5 rounded-sm transition">
+                    <div id="tt-node-a" class="bg-parchmentCard border border-amberGold p-1.5 rounded-sm transition">
                       <span class="block text-[9px] text-crimson font-bold">MACHINE (A)</span>
                     </div>
                     <div id="tt-node-b" class="bg-parchmentCard border border-ink/40 p-1.5 rounded-sm transition">
@@ -629,36 +589,36 @@
                   </div>
                 </div>
 
-                <!-- Interactive Simulation Readout -->
-                <div id="tt-output" class="bg-parchmentCard border border-brass/30 rounded-sm p-2 font-mono text-[11px] text-inkMuted leading-snug">
-                  <strong class="text-ink">Click "Simulate Query"</strong> to see how Turing shifted AI from abstract philosophy to observable intelligent behavior.
+                <!-- Interactive Output -->
+                <div id="tt-output" class="bg-parchmentCard border border-amberGold/30 rounded-sm p-2 font-mono text-[11px] text-inkMuted leading-snug">
+                  <strong class="text-ink">Click "Simulate Query"</strong> to test sample human vs. machine responses from Turing's 1950 paper.
                 </div>
               </div>
 
               <p class="text-xs text-inkMuted leading-snug">
-                If Interrogator <strong>C</strong> cannot reliably tell whether responses come from <strong>Machine A</strong> or <strong>Human B</strong> via text alone, the machine is considered to exhibit intelligent behavior.
+                If Interrogator <strong>C</strong> cannot reliably tell whether text responses come from <strong>Machine A</strong> or <strong>Human B</strong>, the machine is considered to exhibit intelligent behavior.
               </p>
             </div>
 
-            <!-- Right Column: 2 Context Cards (Turing vs McCarthy & Morphogenesis) -->
+            <!-- Right Column: Turing vs McCarthy -->
             <div class="lg:col-span-6 flex flex-col justify-between gap-3">
               <div class="stagger s4 dossier-card-crimson rounded-sm p-3.5 flex-1">
                 <div class="flex items-center justify-between mb-1">
-                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">Precursor of AI: Turing vs. McCarthy</h3>
-                  <span class="font-mono text-[10px] font-bold text-crimson">1950 → 1956</span>
+                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">Alan Turing (1950) — The Precursor</h3>
+                  <span class="font-mono text-[10px] font-bold text-crimson">FOUNDATIONS</span>
                 </div>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Turing laid the theoretical foundations of AI in <strong>1950</strong>, proposing machine learning and neural-inspired networks before the field even had a name. Six years later, in <strong>1956</strong>, computer scientist <strong>John McCarthy</strong> formally coined the term <em>“Artificial Intelligence”</em> at the Dartmouth Conference.
+                  Published <em>“Computing Machinery and Intelligence”</em> in 1950, establishing the theoretical foundations of AI, machine learning, and how to evaluate intelligent behavior—years before the field even had a name.
                 </p>
               </div>
 
               <div class="stagger s5 dossier-card rounded-sm p-3.5 flex-1">
                 <div class="flex items-center justify-between mb-1">
-                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">Beyond Computing: Morphogenesis</h3>
-                  <span class="font-mono text-[10px] font-bold text-brass">BIOLOGY // 1952</span>
+                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">John McCarthy (1956) — Coining "AI"</h3>
+                  <span class="font-mono text-[10px] font-bold text-amberGold">DARTMOUTH</span>
                 </div>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  In his groundbreaking paper <em>“The Chemical Basis of Morphogenesis”</em>, Turing used <strong>reaction–diffusion equations</strong> to show how natural biological patterns—such as <strong>zebra stripes, leopard spots, and seashells</strong>—emerge organically from simple chemical interactions.
+                  Six years later, in <strong>1956</strong>, computer scientist <strong>John McCarthy</strong> formally coined the term <em>“Artificial Intelligence”</em> and organized the Dartmouth Conference, officially founding AI as an academic discipline.
                 </p>
               </div>
             </div>
@@ -666,7 +626,7 @@
         </div>
       </section>
 
-      <!-- ==================== SLIDE 6: PERSECUTION, TRAGEDY & DELAYED JUSTICE ==================== -->
+      <!-- ==================== SLIDE 6: PERSECUTION & THE TURING LAW ==================== -->
       <section class="slide px-5 sm:px-10 lg:px-12 pt-11 pb-4" data-slide="6">
         <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center gap-3.5">
           <div>
@@ -674,21 +634,20 @@
               SECTION 05 // INJUSTICE &amp; HISTORICAL REDRESS (1952–2017)
             </p>
             <h2 class="cipher-title font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-ink"
-                data-text="Persecution, Tragedy & Delayed Justice">
-              Persecution, Tragedy &amp; Delayed Justice
+                data-text="Persecution & The Turing Law">
+              Persecution &amp; The Turing Law
             </h2>
-            <div class="stagger s1 w-16 h-0.5 bg-brass mt-1.5"></div>
+            <div class="stagger s1 w-16 h-0.5 bg-amberGold mt-1.5"></div>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-center">
             <!-- Left Column: Archival Poster -->
             <div class="lg:col-span-4 flex justify-center stagger s2">
-              <div class="photo-mount max-w-[215px] sm:max-w-[250px] w-full -rotate-1" onclick="triggerImageSwap(this)">
-                <span class="photo-swap-hint">Click to swap image</span>
+              <div class="photo-mount max-w-[210px] sm:max-w-[245px] w-full -rotate-1">
                 <div class="aspect-[2/3] w-full overflow-hidden bg-ink flex items-center justify-center">
-                  <img src="image_264be7.jpg" alt="Forgetting the Many: The Royal Pardon of Alan Turing"
+                  <img src="royal pardon.jpeg" alt="The Royal Pardon of Alan Turing"
                        class="w-full h-full object-cover"
-                       onerror="handleImageError(this, 'image_264be7.jpg', 'The Royal Pardon Poster')">
+                       onerror="handleImageError(this, 'royal pardon.jpeg', 'The Royal Pardon Poster')">
                 </div>
                 <p class="mt-1.5 text-center font-mono text-[10px] font-semibold text-inkMuted">
                   “Forgetting the Many: The Royal Pardon of Alan Turing”
@@ -696,37 +655,37 @@
               </div>
             </div>
 
-            <!-- Right Column: Chronological Justice Timeline -->
+            <!-- Right Column: Chronological Timeline -->
             <div class="lg:col-span-8 flex flex-col gap-2.5">
               <div class="stagger s2 dossier-card-crimson rounded-sm p-3 flex gap-3 items-start">
                 <span class="font-mono text-xs font-bold text-parchment bg-crimson px-2 py-0.5 rounded-sm shrink-0">1952</span>
                 <div>
-                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Criminal Conviction</h3>
-                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Despite his top-secret wartime heroism (hidden under the Official Secrets Act), Turing was prosecuted for “gross indecency” under archaic UK anti-homosexuality laws.</p>
+                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Prosecution &amp; Punishment</h3>
+                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Despite saving millions of lives in WWII, Turing was prosecuted for being gay—which was illegal in the UK at the time—stripped of his security clearance, and subjected to forced hormone therapy.</p>
                 </div>
               </div>
 
-              <div class="stagger s3 dossier-card-crimson rounded-sm p-3 flex gap-3 items-start">
-                <span class="font-mono text-xs font-bold text-parchment bg-crimson px-2 py-0.5 rounded-sm shrink-0">1952–54</span>
+              <div class="stagger s3 dossier-card rounded-sm p-3 flex gap-3 items-start">
+                <span class="font-mono text-xs font-bold text-parchment bg-ink px-2 py-0.5 rounded-sm shrink-0">1954</span>
                 <div>
-                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Severe Punishment &amp; Isolation</h3>
-                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Stripped of his GCHQ security clearance, barred from entering the United States, and forced to endure chemical castration (hormone therapy) as an alternative to prison.</p>
+                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Tragic Death at Age 41</h3>
+                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">On June 7, 1954, Turing died of cyanide poisoning at just 41 years old—a devastating loss to science and humanity.</p>
                 </div>
               </div>
 
               <div class="stagger s4 dossier-card rounded-sm p-3 flex gap-3 items-start">
-                <span class="font-mono text-xs font-bold text-parchment bg-ink px-2 py-0.5 rounded-sm shrink-0">JUN 1954</span>
+                <span class="font-mono text-xs font-bold text-ink bg-amberGold px-2 py-0.5 rounded-sm shrink-0">2013</span>
                 <div>
-                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Tragic Death at Age 41</h3>
-                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Found dead on June 7, 1954 from cyanide poisoning beside a half-eaten apple. Officially ruled suicide, though some historians debate accidental laboratory inhalation.</p>
+                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Posthumous Royal Pardon</h3>
+                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Following a 2009 official government apology, <strong>Queen Elizabeth II</strong> granted Turing a rare posthumous Royal Pardon, acknowledging the grave injustice he suffered.</p>
                 </div>
               </div>
 
               <div class="stagger s5 dossier-card rounded-sm p-3 flex gap-3 items-start">
-                <span class="font-mono text-xs font-bold text-ink bg-brass px-2 py-0.5 rounded-sm shrink-0">2009–17</span>
+                <span class="font-mono text-xs font-bold text-parchment bg-ink px-2 py-0.5 rounded-sm shrink-0">2017</span>
                 <div>
-                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">Official Apology, Royal Pardon &amp; Turing Law</h3>
-                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Public apology by PM Gordon Brown (<strong>2009</strong>), posthumous <strong>Royal Pardon</strong> by Queen Elizabeth II (<strong>2013</strong>), and the <strong>Alan Turing Law (2017)</strong>, pardoning ~49,000 other men convicted under the same laws.</p>
+                  <h3 class="font-display text-sm sm:text-base font-bold text-ink">The Alan Turing Law</h3>
+                  <p class="text-xs sm:text-sm text-inkMuted leading-snug">Inspired by his legacy, the UK passed the <strong>Turing Law</strong>, retroactively pardoning approximately <strong>49,000</strong> other men convicted under those same historical laws.</p>
                 </div>
               </div>
             </div>
@@ -734,71 +693,70 @@
         </div>
       </section>
 
-      <!-- ==================== SLIDE 7: ENDURING LEGACY & GLOBAL RECOGNITION ==================== -->
+      <!-- ==================== SLIDE 7: LEGACY & THE £50 BANKNOTE ==================== -->
       <section class="slide px-5 sm:px-10 lg:px-12 pt-11 pb-4" data-slide="7">
         <div class="max-w-7xl mx-auto w-full flex-1 flex flex-col justify-center gap-3.5">
           <div>
             <p class="stagger s1 font-mono text-[11px] font-bold tracking-[0.2em] text-crimson uppercase">
-              SECTION 06 // MODERN IMPACT &amp; TRIBUTES
+              SECTION 06 // GLOBAL RECOGNITION
             </p>
             <h2 class="cipher-title font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-ink"
-                data-text="Enduring Legacy & Global Recognition">
-              Enduring Legacy &amp; Global Recognition
+                data-text="Legacy & The £50 Banknote">
+              Legacy &amp; The £50 Banknote
             </h2>
-            <div class="stagger s1 w-16 h-0.5 bg-brass mt-1.5"></div>
+            <div class="stagger s1 w-16 h-0.5 bg-amberGold mt-1.5"></div>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
-            <!-- Left Column: £50 Banknote + Hidden Details Card -->
+            <!-- Left Column: £50 Banknote + Hidden Details -->
             <div class="lg:col-span-6 flex flex-col justify-between gap-2.5">
-              <div class="stagger s2 photo-mount w-full" onclick="triggerImageSwap(this)">
-                <span class="photo-swap-hint">Click to swap image</span>
+              <div class="stagger s2 photo-mount w-full">
                 <div class="aspect-[16/9] w-full overflow-hidden bg-parchmentDeep flex items-center justify-center">
-                  <img src="image_264b88.jpg" alt="Bank of England £50 polymer banknote featuring Alan Turing"
+                  <img src="50 pund banknote.jpeg" alt="Bank of England £50 Banknote featuring Alan Turing"
                        class="w-full h-full object-cover"
-                       onerror="handleImageError(this, 'image_264b88.jpg', 'Bank of England £50 Note')">
+                       onerror="handleImageError(this, '50 pund banknote.jpeg', 'Bank of England £50 Note')">
                 </div>
                 <p class="mt-1 text-center font-mono text-[10px] font-semibold text-inkMuted">
                   FIG. 4 — Bank of England £50 Polymer Note (Issued June 23, 2021)
                 </p>
               </div>
 
-              <div class="stagger s3 bg-[#221D18] text-parchment border border-brass/60 rounded-sm p-3">
-                <p class="font-mono text-[10px] font-bold uppercase tracking-widest text-brass mb-1.5">
+              <div class="stagger s3 bg-[#231D17] text-parchment border border-amberGold/60 rounded-sm p-3">
+                <p class="font-mono text-[10px] font-bold uppercase tracking-widest text-amberGold mb-1.5">
                   Hidden Details on the £50 Note:
                 </p>
                 <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-1 font-mono text-[10px] sm:text-[11px] text-parchment/90">
                   <li>• Binary ticker tape of his birthday (June 23, 1912)</li>
-                  <li>• Math table from his 1936 paper</li>
+                  <li>• Mathematical formulas from his 1936 paper</li>
                   <li>• Technical drawings of the Bombe &amp; ACE</li>
-                  <li>• His signature &amp; 1949 quote: <em>“This is only a foretaste...”</em></li>
+                  <li>• His signature &amp; 1949 prophetic quote</li>
                 </ul>
               </div>
             </div>
 
-            <!-- Right Column: 3 Legacy Cards -->
+            <!-- Right Column: Legacy Cards -->
             <div class="lg:col-span-6 flex flex-col justify-between gap-3">
               <div class="stagger s2 dossier-card-crimson rounded-sm p-3.5">
                 <div class="flex items-center justify-between mb-1">
-                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">The A.M. Turing Award (Est. 1966)</h3>
-                  <span class="font-mono text-[10px] font-bold text-crimson">$1M PRIZE</span>
+                  <h3 class="font-display text-base sm:text-lg font-bold text-ink">The A.M. Turing Award</h3>
+                  <span class="font-mono text-[10px] font-bold text-crimson">EST. 1966</span>
                 </div>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Presented annually by the Association for Computing Machinery (ACM), it is universally regarded as the <strong>“Nobel Prize of Computing”</strong> for lasting contributions to computer science.
+                  Presented annually by the ACM, it is universally recognized as the <strong>“Nobel Prize of Computing”</strong> for groundbreaking contributions to computer science.
                 </p>
               </div>
 
               <div class="stagger s3 dossier-card rounded-sm p-3.5">
-                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">DNA of Modern Technology</h3>
+                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Father of Theoretical Computer Science</h3>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Every modern CPU architecture, smartphone, programming language, cybersecurity protocol, and generative AI model builds directly upon Turing’s theoretical principles.
+                  From algorithms and cryptography to programming languages and neural networks, modern computing rests directly on Turing’s mathematical discoveries.
                 </p>
               </div>
 
               <div class="stagger s4 dossier-card rounded-sm p-3.5">
-                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Global Cultural Icon</h3>
+                <h3 class="font-display text-base sm:text-lg font-bold text-ink mb-1">Cultural &amp; Scientific Icon</h3>
                 <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                  Voted BBC’s <strong>“Greatest Person of the 20th Century”</strong> (2019), commemorated with statues in Manchester and Bletchley Park, and portrayed in the Academy Award-winning film <em>The Imitation Game</em> (2014).
+                  Voted BBC’s <strong>“Greatest Person of the 20th Century”</strong> (2019), honored with memorials across the UK, and celebrated in the film <em>The Imitation Game</em>.
                 </p>
               </div>
             </div>
@@ -806,7 +764,7 @@
         </div>
       </section>
 
-      <!-- ==================== SLIDE 8: CONCLUSION & REFLECTION ==================== -->
+      <!-- ==================== SLIDE 8: CLOSING ==================== -->
       <section class="slide px-5 sm:px-10 lg:px-14 pt-11 pb-4" data-slide="8">
         <div class="max-w-6xl mx-auto w-full flex-1 flex flex-col items-center justify-center text-center gap-5">
           <div class="stagger s1 stamp-badge text-xs">
@@ -818,40 +776,39 @@
             <p class="typewriter-quote type-cursor font-display italic text-2xl sm:text-3xl lg:text-4xl text-ink leading-relaxed"
                data-quote="“We can only see a short distance ahead, but we can see plenty there that needs to be done.”">
             </p>
-            <footer class="mt-3 font-mono text-xs sm:text-sm font-bold tracking-[0.2em] text-brass uppercase">
+            <footer class="mt-3 font-mono text-xs sm:text-sm font-bold tracking-[0.2em] text-amberGold uppercase">
               — Alan Turing, Computing Machinery and Intelligence (1950)
             </footer>
           </blockquote>
 
-          <div class="stagger s3 w-28 h-0.5 bg-brass"></div>
+          <div class="stagger s3 w-28 h-0.5 bg-amberGold"></div>
 
-          <!-- 3 Summary Pillar Cards -->
+          <!-- 3 Modern Impact Pillars -->
           <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 w-full text-left">
             <div class="stagger s3 dossier-card rounded-sm p-4">
-              <p class="font-mono text-xs font-bold text-crimson mb-1">01. SCIENTIFIC VISIONARY</p>
+              <p class="font-mono text-xs font-bold text-crimson mb-1">01. MODERN COMPUTERS</p>
               <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                Turned abstract mathematical logic into the programmable blueprint for the entire digital age and Artificial Intelligence.
+                Every laptop and server we use today runs on the stored-program principles Turing formalized.
               </p>
             </div>
 
             <div class="stagger s4 dossier-card-crimson rounded-sm p-4">
-              <p class="font-mono text-xs font-bold text-crimson mb-1">02. SILENT WAR HERO</p>
+              <p class="font-mono text-xs font-bold text-crimson mb-1">02. SMARTPHONES &amp; SECURITY</p>
               <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                Saved millions of lives and shortened World War II through sheer ingenuity, working in complete secrecy at Bletchley Park.
+                Modern encryption, cybersecurity, and mobile computing trace their roots to his work at Bletchley Park.
               </p>
             </div>
 
             <div class="stagger s5 dossier-card rounded-sm p-4">
-              <p class="font-mono text-xs font-bold text-crimson mb-1">03. SYMBOL OF JUSTICE</p>
+              <p class="font-mono text-xs font-bold text-crimson mb-1">03. ARTIFICIAL INTELLIGENCE</p>
               <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
-                His tragic persecution and posthumous pardon catalyzed global recognition of human rights and inclusion in science.
+                Every AI tool and intelligent assistant continues the conversation Turing started in 1950.
               </p>
             </div>
           </div>
 
-          <!-- Clean Footer -->
-          <div class="stagger s6 pt-1 flex flex-col sm:flex-row items-center gap-3">
-            <p class="font-display text-lg sm:text-xl font-bold text-ink">
+          <div class="stagger s6 pt-1">
+            <p class="font-display text-lg sm:text-2xl font-bold text-ink">
               Thank You for Your Attention — Any Questions?
             </p>
           </div>
@@ -862,29 +819,26 @@
   </main>
 
   <!-- ==================== BOTTOM PRESENTER CONTROL BAR ==================== -->
-  <footer class="fixed bottom-0 left-0 right-0 h-12 sm:h-14 bg-[#221D18] text-parchment border-t-2 border-brass/60 px-3 sm:px-6 flex items-center justify-between z-30 shadow-lg">
+  <footer class="fixed bottom-0 left-0 right-0 h-12 sm:h-14 bg-[#231D17] text-parchment border-t-2 border-amberGold/60 px-3 sm:px-6 flex items-center justify-between z-30 shadow-lg">
     <!-- Left: Prev / Next Buttons -->
     <div class="flex items-center gap-2">
       <button id="btn-prev" onclick="prevSlide()" title="Previous Slide (Left Arrow)"
-              class="px-2.5 sm:px-3 py-1 bg-parchment/10 hover:bg-brass/30 border border-brass/40 rounded-sm font-mono text-xs transition cursor-pointer disabled:opacity-35">
+              class="px-2.5 sm:px-3 py-1 bg-parchment/10 hover:bg-amberGold/30 border border-amberGold/40 rounded-sm font-mono text-xs transition cursor-pointer disabled:opacity-35">
         ← Prev
       </button>
       <button id="btn-next" onclick="nextSlide()" title="Next Slide (Right Arrow / Space)"
-              class="px-2.5 sm:px-3 py-1 bg-brass hover:bg-brass/90 text-ink font-bold rounded-sm font-mono text-xs transition cursor-pointer disabled:opacity-35">
+              class="px-2.5 sm:px-3 py-1 bg-amberGold hover:bg-amberGold/90 text-ink font-bold rounded-sm font-mono text-xs transition cursor-pointer disabled:opacity-35">
         Next →
       </button>
     </div>
 
-    <!-- Center: Clickable Slide Dots + Counter -->
-    <div class="flex items-center gap-3 flex-1 justify-center max-w-lg mx-2">
-      <span id="slide-counter" class="font-mono text-xs font-bold text-brass whitespace-nowrap">
+    <!-- Center: Slide Counter & Progress Bar -->
+    <div class="flex items-center gap-3 flex-1 justify-center max-w-md mx-2">
+      <span id="slide-counter" class="font-mono text-xs font-bold text-amberGold whitespace-nowrap">
         01 / 08
       </span>
-      <div id="progress-dots" class="hidden sm:flex items-center gap-1.5">
-        <!-- Populated dynamically by JS -->
-      </div>
-      <div class="sm:hidden w-24 h-1.5 bg-parchment/15 rounded-sm overflow-hidden border border-brass/30">
-        <div id="progress-bar-mobile" class="h-full bg-brass transition-all duration-300" style="width: 12.5%;"></div>
+      <div class="w-full max-w-[220px] h-2 bg-parchment/15 rounded-sm overflow-hidden border border-amberGold/35">
+        <div id="progress-bar" class="h-full bg-amberGold transition-all duration-300" style="width: 12.5%;"></div>
       </div>
     </div>
 
@@ -892,7 +846,7 @@
     <div class="flex items-center gap-2">
       <button onclick="toggleFullscreen()" title="Toggle Fullscreen (F)"
               class="px-2.5 sm:px-3 py-1 bg-parchment/10 hover:bg-parchment/20 border border-parchment/25 rounded-sm font-mono text-xs transition cursor-pointer">
-        Fullscreen <span class="hidden sm:inline text-brass">(F)</span>
+        Fullscreen <span class="hidden sm:inline text-amberGold">(F)</span>
       </button>
     </div>
   </footer>
@@ -906,43 +860,20 @@
     let activeCipherIntervals = [];
     let targetPhotoMount = null;
 
-    // 1. Build Clickable Progress Dots
-    function initProgressDots() {
-      const container = document.getElementById('progress-dots');
-      container.innerHTML = '';
-      for (let i = 0; i < totalSlides; i++) {
-        const dot = document.createElement('button');
-        dot.className = 'w-6 h-2 rounded-sm transition-all duration-300 cursor-pointer border border-brass/40 bg-parchment/15 hover:bg-brass/50';
-        dot.title = `Go to Slide ${i + 1}`;
-        dot.addEventListener('click', () => goToSlide(i));
-        container.appendChild(dot);
-      }
-    }
-
+    // 1. Update Counter, Progress Bar, and Button States
     function updateProgressUI() {
       const formattedNum = String(currentSlide + 1).padStart(2, '0');
       const formattedTotal = String(totalSlides).padStart(2, '0');
 
       document.getElementById('slide-counter').textContent = `${formattedNum} / ${formattedTotal}`;
       document.getElementById('top-file-tag').textContent = `DOSSIER ${formattedNum} / ${formattedTotal}`;
-      document.getElementById('progress-bar-mobile').style.width = `${((currentSlide + 1) / totalSlides) * 100}%`;
-
-      const dots = document.querySelectorAll('#progress-dots button');
-      dots.forEach((dot, idx) => {
-        if (idx === currentSlide) {
-          dot.className = 'w-9 h-2 rounded-sm transition-all duration-300 cursor-pointer border border-brass bg-brass';
-        } else if (idx < currentSlide) {
-          dot.className = 'w-6 h-2 rounded-sm transition-all duration-300 cursor-pointer border border-brass/60 bg-brass/45 hover:bg-brass/70';
-        } else {
-          dot.className = 'w-6 h-2 rounded-sm transition-all duration-300 cursor-pointer border border-brass/35 bg-parchment/15 hover:bg-brass/45';
-        }
-      });
+      document.getElementById('progress-bar').style.width = `${((currentSlide + 1) / totalSlides) * 100}%`;
 
       document.getElementById('btn-prev').disabled = currentSlide === 0;
       document.getElementById('btn-next').disabled = currentSlide === totalSlides - 1;
     }
 
-    // 2. Enigma Cipher Scramble / Decode Effect on Slide Titles
+    // 2. Enigma Cipher Decryption Animation on Slide Titles
     function runCipherEffect(element) {
       const targetText = element.getAttribute('data-text');
       if (!targetText) return;
@@ -950,13 +881,13 @@
       const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
       let iteration = 0;
       const totalSteps = targetText.length;
-      const intervalMs = Math.max(18, Math.floor(650 / Math.max(totalSteps, 1)));
+      const intervalMs = Math.max(18, Math.floor(620 / Math.max(totalSteps, 1)));
 
       const interval = setInterval(() => {
         element.textContent = targetText
           .split('')
           .map((char, idx) => {
-            if (' &:—?!.,’\''.includes(char)) return char;
+            if (' &:—?!.,’\'£'.includes(char)) return char;
             if (idx < iteration) return targetText[idx];
             return alphabet[Math.floor(Math.random() * alphabet.length)];
           })
@@ -987,7 +918,7 @@
           activeTypewriterTimer = setTimeout(typeChar, 28);
         }
       }
-      activeTypewriterTimer = setTimeout(typeChar, 260);
+      activeTypewriterTimer = setTimeout(typeChar, 240);
     }
 
     function clearTextAnimations() {
@@ -1027,7 +958,7 @@
       if (currentSlide > 0) goToSlide(currentSlide - 1);
     }
 
-    // 5. Interactive Turing Machine Tape Visualizer (Slide 2)
+    // 5. Interactive Turing Machine Binary Tape Visualizer (Slide 2)
     let tmTape = [0, 1, 1, 0, 1, 0, 1, 1, 0];
     let tmHead = 0;
     let tmStateIndex = 0;
@@ -1044,10 +975,10 @@
         const isHead = idx === tmHead;
         const cell = document.createElement('div');
         cell.className = isHead
-          ? 'relative h-10 flex items-center justify-center rounded-sm bg-crimson text-parchment border-2 border-brass shadow-md scale-105 transition-all duration-200'
-          : 'h-10 flex items-center justify-center rounded-sm bg-parchment/10 text-parchment/85 border border-brass/30 transition-all duration-200';
+          ? 'relative h-10 flex items-center justify-center rounded-sm bg-crimson text-parchment border-2 border-amberGold shadow-md scale-105 transition-all duration-200'
+          : 'h-10 flex items-center justify-center rounded-sm bg-parchment/10 text-parchment/85 border border-amberGold/30 transition-all duration-200';
         cell.innerHTML = isHead
-          ? `<span class="absolute -top-4 text-[10px] text-brass font-bold">▼</span>${bit}`
+          ? `<span class="absolute -top-4 text-[10px] text-amberGold font-bold">▼</span>${bit}`
           : `${bit}`;
         container.appendChild(cell);
       });
@@ -1087,22 +1018,22 @@
       }, 1100);
     }
 
-    // 6. Interactive Turing Test Simulator (Slide 5)
+    // 6. Interactive Turing Test Query Simulator (Slide 5)
     const turingTestSamples = [
       {
-        q: 'Interrogator C: "Please write me a sonnet about the Forth Bridge."',
-        a: 'Respondent A: "Count me out on this one. I never could write poetry."',
-        note: 'Result: Human-like deflection — Interrogator C is unsure if A is Human or Machine!'
+        q: 'Interrogator C: "Please write me a sonnet on the subject of the Forth Bridge."',
+        a: 'Machine A: "Count me out on this one. I never could write poetry."',
+        note: 'Verdict: Human-like deflection — Interrogator C cannot tell if A is human or machine.'
       },
       {
         q: 'Interrogator C: "Add 34,957 to 70,764."',
-        a: 'Respondent A: (pauses 20 seconds)... "105,621."',
-        note: 'Result: Machine intentionally pauses & makes a slight human-like arithmetic slip!'
+        a: 'Machine A: (pauses 25 seconds)... "105,621."',
+        note: 'Verdict: Intentional delay and a minor human-like arithmetic slip!'
       },
       {
         q: 'Interrogator C: "Do you play chess? What is your move?"',
-        a: 'Respondent A: "Yes — I have K at my K1, and no other pieces. I move to K2."',
-        note: 'Result: Turing predicted machines would eventually converse seamlessly in natural text.'
+        a: 'Human B: "Yes — I have K at my K1, and no other pieces. I move to K2."',
+        note: 'Verdict: Turing predicted machines would eventually converse naturally in text.'
       }
     ];
     let ttIndex = 0;
@@ -1114,16 +1045,16 @@
       const nodeA = document.getElementById('tt-node-a');
       const nodeB = document.getElementById('tt-node-b');
       nodeA.classList.add('ring-2', 'ring-crimson');
-      nodeB.classList.add('ring-2', 'ring-brass');
+      nodeB.classList.add('ring-2', 'ring-amberGold');
       setTimeout(() => {
         nodeA.classList.remove('ring-2', 'ring-crimson');
-        nodeB.classList.remove('ring-2', 'ring-brass');
+        nodeB.classList.remove('ring-2', 'ring-amberGold');
       }, 700);
 
       document.getElementById('tt-output').innerHTML = `
         <div class="text-ink font-semibold">${sample.q}</div>
         <div class="text-crimson mt-0.5">${sample.a}</div>
-        <div class="text-inkMuted text-[10px] mt-1 border-t border-brass/25 pt-1">${sample.note}</div>
+        <div class="text-inkMuted text-[10px] mt-1 border-t border-amberGold/25 pt-1">${sample.note}</div>
       `;
     }
 
@@ -1136,32 +1067,32 @@
           document.exitFullscreen();
         }
       } catch (err) {
-        // Ignore if restricted by iframe sandbox
+        // Ignore if restricted by browser sandbox
       }
     }
 
-    // 8. Click-to-Load / Swap Local Archival Images
+    // 8. Clean Fallback Click-to-Upload Handler (only triggers if image fails to load)
     function handleImageError(imgEl, filename, label) {
       imgEl.onerror = null;
       const container = imgEl.parentElement;
+      const mountEl = container.closest('.photo-mount');
       imgEl.classList.add('hidden');
 
       if (container.querySelector('.fallback-box')) return;
 
       const fallback = document.createElement('div');
-      fallback.className = 'fallback-box w-full h-full flex flex-col items-center justify-center p-3 text-center border-2 border-dashed border-brass/65 bg-parchmentDeep/80 hover:bg-brass/15 transition';
+      fallback.className = 'fallback-box w-full h-full flex flex-col items-center justify-center p-3 text-center border-2 border-dashed border-amberGold/65 bg-parchmentDeep/80 hover:bg-amberGold/15 transition cursor-pointer';
       fallback.innerHTML = `
         <span class="font-mono text-[9px] uppercase tracking-widest text-crimson font-bold mb-1">ARCHIVAL PHOTO</span>
         <span class="font-display text-xs sm:text-sm font-bold text-ink mb-1.5">${label}</span>
         <span class="font-mono text-[10px] px-2 py-0.5 bg-ink text-parchment rounded-sm">Click to select local file</span>
         <span class="font-mono text-[9px] text-inkMuted mt-1">(${filename})</span>
       `;
+      fallback.addEventListener('click', () => {
+        targetPhotoMount = mountEl;
+        document.getElementById('local-img-picker').click();
+      });
       container.appendChild(fallback);
-    }
-
-    function triggerImageSwap(mountEl) {
-      targetPhotoMount = mountEl;
-      document.getElementById('local-img-picker').click();
     }
 
     document.getElementById('local-img-picker').addEventListener('change', (e) => {
@@ -1182,7 +1113,7 @@
       e.target.value = '';
     });
 
-    // 9. Keyboard & Touch Navigation
+    // 9. Keyboard & Touch Swipe Navigation
     document.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
@@ -1208,9 +1139,8 @@
       }
     }, { passive: true });
 
-    // Initialize Everything on Load
+    // Initialize on Load
     window.addEventListener('DOMContentLoaded', () => {
-      initProgressDots();
       renderTuringTape();
       startTuringLoop();
       goToSlide(0);
